@@ -1,0 +1,48 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-image: url("mario-bg.jpg");
+   background-size: cover;
+   overflow: hidden;
+}
+#board{
+    width: 500px;
+    height: 450px;
+    background-image: url("soil.png");
+    margin-top: 30px;
+    margin-left: 340px;
+    display: flex;
+    flex-wrap: wrap;
+    background-size: cover;
+    border: 3px solid white;
+   
+    border-radius: 25px;}
+#board div{
+    width: 150px;
+    height: 150px;
+    background-image: url("pipe.png");
+    background-size: cover;
+}
+#board div img{
+    width: 100px;
+    height: 100px;
+
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-drag: none;
+    -webkit-user-select:none;
+    -ms-user-select:none
+}
+.button{
+    padding: 10px 10px;
+    border: 1px solid black;
+    background-color: rgb(81, 81, 200);
+    border-radius: 25px;
+     margin-right: 40px;
+     margin-top: 4px;
+}
